@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結乃葉総合サービス株式会社｜公式ホームページ</title>
+<meta name="description" content="小学生3兄弟15組・45人の架空の会社「結乃葉総合サービス株式会社」の公式ホームページ。会社概要、事業内容、全社員のプロフィール、本社・支社の情報。">
+<link rel="icon" href="img/logo.webp">
+<meta property="og:title" content="結乃葉総合サービス株式会社｜公式ホームページ">
+<meta property="og:type" content="website">
+<meta property="og:description" content="小学生3兄弟15組・45人の架空の会社。人と地域と未来を、まっすぐ結ぶ。">
+<link rel="canonical" href="https://yunoha-service-official.github.io/">
+<meta property="og:url" content="https://yunoha-service-official.github.io/">
+<meta property="og:image" content="https://yunoha-service-official.github.io/img/series.webp">
+<style>
+:root{
+  --green:#1f7a3a; --green-d:#155a2a; --leaf:#e9f5ec; --navy:#14325c; --ink:#1b2a3d; --sub:#55657a;
+  --bg:#fbfaf5; --card:#ffffff; --line:#dfe5dc; --gold:#e8a917; --r:18px;
+  --font:"Hiragino Maru Gothic ProN","BIZ UDPGothic","Yu Gothic UI","Yu Gothic","Meiryo",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{line-height:1.35;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}
+a{color:var(--green-d)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ヘッダー */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
+.brand img{width:44px;height:44px;object-fit:cover;object-position:50% 34%;border-radius:50%;background:#fff}
+.nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:8px 11px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:700;white-space:nowrap}
+.nav a:hover{background:var(--leaf);color:var(--green-d)}
+
+/* ヒーロー */
+.hero{background:linear-gradient(160deg,#eaf6ee 0%,#f7fbf2 45%,#e6eef9 100%);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:end;padding-top:56px}
+.hero .lead{padding-bottom:56px}
+.kicker{display:inline-block;background:var(--navy);color:#fff;font-size:13px;font-weight:700;padding:4px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,5.2vw,54px);color:var(--navy);letter-spacing:.02em}
+.hero h1 span{color:var(--green)}
+.hero .sub{font-size:clamp(17px,2.2vw,22px);font-weight:700;color:var(--green-d);margin:14px 0 18px}
+.hero .txt{color:var(--sub);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--green);background:var(--green);color:#fff}
+.btn.ghost{background:#fff;color:var(--green-d)}
+.btn:hover{filter:brightness(1.08)}
+.trio{display:flex;justify-content:center;align-items:flex-end}
+.trio img{width:36%;margin:0 -3%;filter:drop-shadow(0 10px 14px rgba(20,50,92,.18))}
+.trio img:nth-child(2){width:42%;z-index:1}
+.nums{background:var(--navy);color:#fff}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.nums div{padding:18px 6px;border-left:1px solid rgba(255,255,255,.15)}
+.nums div:first-child{border-left:0}
+.nums b{display:block;font-size:clamp(26px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
+.nums span{font-size:13px;opacity:.85}
+
+/* セクション */
+section{padding:72px 0}
+section:nth-of-type(even){background:#fff}
+.sec-h{margin-bottom:32px}
+.sec-h .en{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--green)}
+.sec-h h2{font-size:clamp(24px,3.4vw,34px);color:var(--navy)}
+.sec-h p{color:var(--sub);margin:.6em 0 0;max-width:44em}
+.note{font-size:13px;color:var(--sub)}
+
+.about{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:start}
+.about .logo{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.slogan{border-left:6px solid var(--green);padding:6px 0 6px 18px;margin:0 0 22px}
+.slogan b{display:block;font-size:clamp(20px,2.8vw,28px);color:var(--navy)}
+.slogan span{font-weight:700;color:var(--green-d)}
+table.info{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;border-spacing:0}
+table.info th,table.info td{padding:12px 16px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+table.info tr:first-child th,table.info tr:first-child td{border-top:0}
+table.info th{width:9.5em;background:var(--leaf);color:var(--green-d);font-size:14px;white-space:nowrap}
+
+.steps{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 14px;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:8px}
+.steps b{display:block;color:var(--navy)}
+.steps span{font-size:14px;color:var(--sub);line-height:1.6;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.box h3{font-size:18px;color:var(--navy);margin-bottom:12px}
+.box ul{margin:0;padding-left:1.2em}
+
+.bases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.base{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--green);border-radius:var(--r);padding:22px}
+.base:nth-child(2){border-top-color:#0b6e4f}.base:nth-child(3){border-top-color:#ff7f50}
+.base .city{font-size:13px;font-weight:700;color:var(--green-d);margin:0}
+.base h3{font-size:24px;color:var(--navy)}
+.base h3 small{display:block;font-size:13px;color:var(--sub);font-weight:400}
+.base .head{font-weight:700;margin:.6em 0 .2em}
+.depts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.dept{width:100%;display:grid;grid-template-columns:1fr auto;gap:0 8px;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.dept:hover{border-color:var(--green);background:var(--leaf)}
+.dept .dn{font-weight:700;color:var(--navy)}
+.dept .dt{grid-column:1;font-size:13px;color:var(--sub)}
+.dept .dots{grid-row:1/3;grid-column:2;display:flex;gap:4px;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+
+/* 社員 */
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.search{flex:1;min-width:200px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font:inherit;background:#fff}
+#count{font-size:14px;color:var(--sub);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+.mem{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden;text-align:left;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.mem:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(20,50,92,.12)}
+.mem .ph{height:150px;display:flex;justify-content:center;align-items:flex-end;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,#fff),color-mix(in srgb,var(--c) 8%,#fff));border-bottom:5px solid var(--c)}
+.mem .ph img{height:140px;width:auto}
+.mem .tx{padding:10px 12px 14px;display:grid;gap:1px}
+.mem .yo{font-size:11px;color:var(--sub);line-height:1.2}
+.mem .na{font-weight:700;font-size:17px;color:var(--navy);line-height:1.3}
+.mem .de{font-size:12px;color:var(--green-d);font-weight:700;line-height:1.4;margin-top:4px}
+.mem .ya{font-size:12px;color:var(--sub);line-height:1.45}
+.empty{padding:30px;text-align:center;color:var(--sub)}
+
+dialog{border:0;border-radius:22px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);box-shadow:0 30px 80px rgba(0,0,0,.35);color:var(--ink);font-family:var(--font)}
+dialog::backdrop{background:rgba(15,30,55,.6)}
+.dh{display:flex;gap:16px;align-items:flex-end;padding:20px 22px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 26%,#fff),#fff);border-top:8px solid var(--c)}
+.dh img{height:170px;width:auto;flex:none}
+.dh .t{padding-bottom:14px;min-width:0}
+.dh .yo{font-size:13px;color:var(--sub)}
+.dh h3{font-size:28px;color:var(--navy)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.badge.col{background:var(--c);color:var(--k);border-color:rgba(0,0,0,.2)}
+.db{padding:6px 22px 22px}
+.db dl{display:grid;grid-template-columns:6.5em 1fr;margin:0;border-top:1px solid var(--line)}
+.db dt,.db dd{padding:9px 0;border-bottom:1px solid var(--line);margin:0}
+.db dt{font-weight:700;color:var(--green-d);font-size:14px}
+.db .card{margin-top:16px;border-radius:12px;border:1px solid var(--line);width:100%;max-width:460px}
+.dnav{display:flex;gap:8px;justify-content:space-between;padding:12px 22px;border-top:1px solid var(--line);background:var(--bg);position:sticky;bottom:0}
+.dnav button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-weight:700;white-space:nowrap;font-size:14px}
+.dnav .x{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* 案件 */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.case .series{border-radius:var(--r);background:linear-gradient(160deg,#7fc8f2,#dff3ff);padding:10px}
+.goals{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.goals li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.goals b{color:var(--navy)}
+.bar{height:14px;border-radius:999px;background:#e6ebe4;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),#56b870);border-radius:999px}
+.goals .st{font-size:14px;color:var(--sub)}
+table.list{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+table.list th,table.list td{padding:11px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+table.list thead th{background:var(--leaf);color:var(--green-d);font-size:14px;border-top:0}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{font-size:12px;font-weight:700;background:var(--leaf);color:var(--green-d);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.radio{background:linear-gradient(135deg,#14325c,#1f7a3a);color:#fff;border-radius:24px;padding:34px;display:grid;gap:8px}
+.radio h3{font-size:24px}
+.radio .soon{justify-self:start;background:var(--gold);color:#3a2a00;font-weight:700;font-size:13px;padding:4px 14px;border-radius:999px}
+.chs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ch{display:grid;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;color:var(--ink);border-top:6px solid #e62117}
+.ch:hover{box-shadow:0 10px 22px rgba(20,50,92,.12)}
+.ch b{font-size:18px;color:var(--navy);line-height:1.4}
+.ch span{font-size:14px;color:var(--sub);line-height:1.6}
+.ch .go{justify-self:start;margin-top:6px;background:#e62117;color:#fff;font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px}
+.sub-h{font-size:20px;color:var(--navy);margin:34px 0 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.sub-h:first-of-type{margin-top:0}
+.sub-h small{font-size:13px;color:var(--sub);font-weight:400}
+.yts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.yt{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.yt:hover{box-shadow:0 10px 22px rgba(20,50,92,.12)}
+.yt img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#dde3ea}
+.yt .t{padding:10px 12px 4px;font-weight:700;font-size:14px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.yt .m{padding:0 12px 12px;font-size:12px;color:var(--sub);margin-top:auto}
+.yts.shorts{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.yts.shorts .yt img{aspect-ratio:9/16}
+.tag.on{background:#e62117;color:#fff}
+.none{color:var(--sub);background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px;margin:0;grid-column:1/-1}
+footer{background:var(--navy);color:#cfd9e8;padding:36px 0;font-size:13px}
+footer b{color:#fff;font-size:16px}
+footer p{margin:.3em 0}
+footer a{color:#fff}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:36px}.hero .lead{padding-bottom:8px}.trio{max-width:420px;margin:0 auto}
+  .about,.two,.case,.chs{grid-template-columns:1fr}.yts{grid-template-columns:1fr 1fr;gap:10px}.yts.shorts{grid-template-columns:repeat(3,1fr)}.about .logo{max-width:240px;margin:0 auto}
+  .steps{grid-template-columns:1fr 1fr}.bases{grid-template-columns:1fr}
+  section{padding:52px 0}.brand span{display:none}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .dh img{height:120px}.dh h3{font-size:22px}
+  table.info th{width:6.5em;white-space:normal}
+  .nums .wrap{padding:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mem{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><img src="img/logo.webp" alt=""><span>結乃葉総合サービス</span></a>
+  <nav class="nav" aria-label="メニュー">
+    <a href="#about">会社概要</a><a href="#business">事業内容</a><a href="#bases">本社・支社</a><a href="#members">社員紹介</a><a href="#case">案件</a><a href="#channels">チャンネル</a><a href="#movies">動画</a><a href="#radio">ラジオ</a>
+  </nav>
+</div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+  <div class="lead">
+    <span class="kicker">小学生3兄弟15組・45人の会社</span>
+    <h1>人と地域と未来を、<br><span>まっすぐ結ぶ。</span></h1>
+    <p class="sub">ひらめきを、役立つ仕事に。</p>
+    <p class="txt">結乃葉総合サービス株式会社は、ゲーム実況や物語を通じて、さまざまな依頼を解決する架空の会社です。それぞれの得意分野を生かして、仲間と協力しながら活動しています。</p>
+    <div class="cta"><a class="btn" href="#members">45人の社員を見る</a><a class="btn ghost" href="#case">いまの案件を見る</a></div>
+  </div>
+  <div class="trio"><img src="img/m02_1.webp" alt="桜木ソラ"><img src="img/m02_0.webp" alt="桜木カイ"><img src="img/m02_2.webp" alt="桜木リク"></div>
+</div></div>
+<div class="nums"><div class="wrap">
+  <div><b>3</b><span>グループ会社</span></div><div><b>15</b><span>専門部署</span></div><div><b>15</b><span>組の3兄弟</span></div><div><b>45</b><span>名の社員</span></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="sec-h"><div class="en">ABOUT</div><h2>会社概要</h2></div>
+  <div class="about">
+    <div class="logo"><img src="img/logo.webp" alt="株式会社 結乃葉総合サービスのロゴ" width="500" height="500"></div>
+    <div>
+      <div class="slogan"><b>人と地域と未来を、まっすぐ結ぶ。</b><span>ひらめきを、役立つ仕事に。</span></div>
+      <table class="info">
+        <tr><th>会社名</th><td>結乃葉総合サービス株式会社</td></tr>
+        <tr><th>代表</th><td>代表取締役社長・案件統括責任者　桜木カイ（小学5年生）</td></tr>
+        <tr><th>経営陣</th><td>取締役副社長・企画開発責任者　桜木ソラ<br>取締役・広報福利厚生責任者　桜木リク</td></tr>
+        <tr><th>本社</th><td>結星市</td></tr>
+        <tr><th>グループ会社</th><td>結乃葉みらい地域サービス株式会社（瑞葉支社・瑞葉市）<br>結乃葉はなおか交流サービス株式会社（花丘支社・花丘町）</td></tr>
+        <tr><th>社員数</th><td>45名（3兄弟15組。長男＝小学5年生、次男＝小学2年生、三男＝小学1年生）</td></tr>
+        <tr><th>あゆみ</th><td>2026年5月30日　会社設立のご挨拶となる初投稿動画を公開<br>その後、組織と活動内容が大きく変わり、3社・15部署・45名の新体制に</td></tr>
+        <tr><th>主な活動</th><td>Steamゲームを舞台にした案件実況シリーズの制作・投稿</td></tr>
+      </table>
+      <p class="note" style="margin-top:10px">※結乃葉総合サービスは、動画の中の架空の会社です。実在の会社・団体・地名とは関係ありません。</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="business"><div class="wrap">
+  <div class="sec-h"><div class="en">BUSINESS</div><h2>事業内容</h2><p>主に Steam で配信されているゲームを舞台に、架空の依頼を解決していきます。案件の内容によって、担当する部署や3兄弟が変わります。</p></div>
+  <ol class="steps">
+    <li><b>案件受付</b><span>本社で案件を受け付けます。</span></li>
+    <li><b>担当部署決定</b><span>どの部署が担当するのか決めます。</span></li>
+    <li><b>業務実施</b><span>担当のみんながお仕事を頑張ります。</span></li>
+    <li><b>品質確認</b><span>成果を確認します。</span></li>
+    <li><b>業務報告</b><span>結果を報告します。</span></li>
+  </ol>
+  <div class="two">
+    <div class="box"><h3>案件と担当部署の例</h3><table class="info"><tr><th>建物を作るゲーム</th><td>施設設計開発部</td></tr><tr><th>機械を作るゲーム</th><td>機械整備開発部</td></tr><tr><th>電車のゲーム</th><td>交通案内部</td></tr><tr><th>謎解きゲーム</th><td>謎解き企画部</td></tr><tr><th>お料理のゲーム</th><td>農業食料管理部</td></tr></table></div>
+    <div class="box"><h3>今後の活動</h3><ul>
+      <li>Steamゲームを中心とした案件実況シリーズ</li><li>社員紹介</li><li>会社の活動報告</li><li>特別企画</li><li>コラボレーション企画</li>
+    </ul><p style="margin:14px 0 0">ワチャワチャゲームチャンネルとも連携しながら活動していきます。<br><b>最初の目標：チャンネル登録者数100人！</b></p></div>
+  </div>
+</div></section>
+
+<section id="bases"><div class="wrap">
+  <div class="sec-h"><div class="en">OFFICES</div><h2>本社・支社</h2><p>部署をえらぶと、その部署の3兄弟が下の社員紹介に出ます。</p></div>
+  <div class="bases"><article class="base"><p class="city">結星市</p><h3>本社<small>結乃葉総合サービス株式会社</small></h3><p class="head">代表取締役社長 桜木カイ</p><p>5組の3兄弟、合計15名が所属。案件の受付と、会社全体のまとめ役です。</p><ul class="depts"><li><button type="button" class="dept" data-g="1"><span class="dn">安全物流管理部</span><span class="dt">大館3兄弟・常盤家</span><span class="dots"><span class="dot" style="background:#E53935" title="赤"></span><span class="dot" style="background:#FB8C00" title="オレンジ"></span><span class="dot" style="background:#FDD835" title="黄色"></span></span></button></li><li><button type="button" class="dept" data-g="2"><span class="dn">経営陣</span><span class="dt">賑やか3兄弟・桜木家</span><span class="dots"><span class="dot" style="background:#1E63E9" title="青"></span><span class="dot" style="background:#38BDF8" title="水色"></span><span class="dot" style="background:#9ACD32" title="黄緑"></span></span></button></li><li><button type="button" class="dept" data-g="3"><span class="dn">現場サービス部</span><span class="dt">海星3兄弟・汐見家</span><span class="dots"><span class="dot" style="background:#1F2E55" title="紺"></span><span class="dot" style="background:#1FB5C1" title="ターコイズ"></span><span class="dot" style="background:#2E8B57" title="エメラルド"></span></span></button></li><li><button type="button" class="dept" data-g="4"><span class="dn">施設設計開発部</span><span class="dt">星空3兄弟・天野家</span><span class="dots"><span class="dot" style="background:#6A3FB5" title="紫"></span><span class="dot" style="background:#F06292" title="ピンク"></span><span class="dot" style="background:#F5E6B8" title="クリーム"></span></span></button></li><li><button type="button" class="dept" data-g="5"><span class="dn">調査品質管理部</span><span class="dt">白川3兄弟・白川家</span><span class="dots"><span class="dot" style="background:#F5F5F5" title="白"></span><span class="dot" style="background:#B0BEC5" title="シルバー"></span><span class="dot" style="background:#D7B98E" title="ベージュ"></span></span></button></li></ul></article><article class="base"><p class="city">瑞葉市</p><h3>瑞葉支社<small>結乃葉みらい地域サービス株式会社</small></h3><p class="head">支社長 朝霧朔弥</p><p>5組の3兄弟、合計15名が所属。</p><ul class="depts"><li><button type="button" class="dept" data-g="6"><span class="dn">瑞葉支社経営部</span><span class="dt">霧森3兄弟・朝霧家</span><span class="dots"><span class="dot" style="background:#0B6E4F" title="深緑"></span><span class="dot" style="background:#A4D83A" title="ライム"></span><span class="dot" style="background:#E94F64" title="ローズ"></span></span></button></li><li><button type="button" class="dept" data-g="7"><span class="dn">機械整備開発部</span><span class="dt">機巧3兄弟・久世家</span><span class="dots"><span class="dot" style="background:#2F2F2F" title="黒"></span><span class="dot" style="background:#B5651D" title="ブロンズ"></span><span class="dot" style="background:#F4D35E" title="金"></span></span></button></li><li><button type="button" class="dept" data-g="8"><span class="dn">農業食料管理部</span><span class="dt">豊穣3兄弟・小森家</span><span class="dots"><span class="dot" style="background:#556B2F" title="深緑"></span><span class="dot" style="background:#F08A24" title="オレンジ"></span><span class="dot" style="background:#8AC926" title="黄緑"></span></span></button></li><li><button type="button" class="dept" data-g="9"><span class="dn">企画演出広報部</span><span class="dt">彩音3兄弟・水瀬家</span><span class="dots"><span class="dot" style="background:#7B2CBF" title="紫"></span><span class="dot" style="background:#4361EE" title="青"></span><span class="dot" style="background:#72DDF7" title="水色"></span></span></button></li><li><button type="button" class="dept" data-g="10"><span class="dn">防災救助活動部</span><span class="dt">疾風3兄弟・風間家</span><span class="dots"><span class="dot" style="background:#0077B6" title="青"></span><span class="dot" style="background:#D62828" title="赤"></span><span class="dot" style="background:#2A9D4F" title="緑"></span></span></button></li></ul></article><article class="base"><p class="city">花丘町</p><h3>花丘支社<small>結乃葉はなおか交流サービス株式会社</small></h3><p class="head">支社長 三枝直人</p><p>5組の3兄弟、合計15名が所属。</p><ul class="depts"><li><button type="button" class="dept" data-g="11"><span class="dn">花丘支社経営部</span><span class="dt">陽だまり3兄弟・三枝家</span><span class="dots"><span class="dot" style="background:#FF7F50" title="コーラルオレンジ"></span><span class="dot" style="background:#1F3A93" title="ネイビー"></span><span class="dot" style="background:#7FDBB6" title="ミントグリーン"></span></span></button></li><li><button type="button" class="dept" data-g="12"><span class="dn">交通案内部</span><span class="dt">乗風3兄弟・成瀬家</span><span class="dots"><span class="dot" style="background:#4FB3E8" title="スカイブルー"></span><span class="dot" style="background:#F5E050" title="レモンイエロー"></span><span class="dot" style="background:#B8C0C8" title="ライトグレー"></span></span></button></li><li><button type="button" class="dept" data-g="13"><span class="dn">映像制作部</span><span class="dt">映空3兄弟・藤崎家</span><span class="dots"><span class="dot" style="background:#8E1B3A" title="ワインレッド"></span><span class="dot" style="background:#1FB5C1" title="ターコイズブルー"></span><span class="dot" style="background:#A98BD9" title="ラベンダー"></span></span></button></li><li><button type="button" class="dept" data-g="14"><span class="dn">科学研究部</span><span class="dt">知空3兄弟・水野家</span><span class="dots"><span class="dot" style="background:#0F9B8E" title="エメラルドブルー"></span><span class="dot" style="background:#F28C28" title="マンダリンオレンジ"></span><span class="dot" style="background:#EDEAE0" title="パールホワイト"></span></span></button></li><li><button type="button" class="dept" data-g="15"><span class="dn">謎解き企画部</span><span class="dt">ひらめき3兄弟・七瀬家</span><span class="dots"><span class="dot" style="background:#00727A" title="ディープターコイズ"></span><span class="dot" style="background:#FF8C00" title="ブライトオレンジ"></span><span class="dot" style="background:#D1B3F0" title="ラベンダー"></span></span></button></li></ul></article></div>
+</div></section>
+
+<section id="members"><div class="wrap">
+  <div class="sec-h"><div class="en">MEMBERS</div><h2>社員紹介</h2><p>15組の3兄弟、45人のプロフィールです。お気に入りの3兄弟を見つけてください。</p></div>
+  <div class="tools">
+    <div class="chips" role="group" aria-label="拠点でしぼる">
+      <button class="chip" type="button" data-b="" aria-pressed="true">全員</button><button class="chip" type="button" data-b="本社" aria-pressed="false">本社</button><button class="chip" type="button" data-b="瑞葉支社" aria-pressed="false">瑞葉支社</button><button class="chip" type="button" data-b="花丘支社" aria-pressed="false">花丘支社</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="名前・部署・得意なことでさがす" aria-label="社員をさがす">
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="case"><div class="wrap">
+  <div class="sec-h"><div class="en">CASE No.0001</div><h2>第0001号案件　ウォブリー島 地域生活支援事業</h2></div>
+  <div class="case">
+    <div>
+      <div class="series"><img src="img/series.webp" alt="賑やか3兄弟のドタバタ島暮らし！～結乃葉総合サービス・ウォブリー島出張編～" width="1100" height="550"></div>
+      <table class="info" style="margin-top:16px">
+        <tr><th>案件番号</th><td>YNH-CASE-0001</td></tr>
+        <tr><th>依頼元</th><td>ウォブリー島地域生活支援協議会</td></tr>
+        <tr><th>担当部署</th><td>本社・経営陣</td></tr>
+        <tr><th>現地担当</th><td>賑やか3兄弟・桜木家（操作：カイ／ガヤ：ソラ・リク）</td></tr>
+        <tr><th>使用ゲーム</th><td>Wobbly Life</td></tr>
+      </table>
+    </div>
+    <div>
+      <p><b>3つの達成目標</b>　<span class="note">進み具合は Part3 まで</span></p>
+      <ul class="goals">
+        <li><b>① ウォブリー島の異なる種類の仕事を10種類以上成功させる。</b><div class="bar"><i style="width:calc(5 * 10%)"></i></div><span class="st">5 ／ 10 種類</span></li>
+        <li><b>② 仕事で稼いだ資金を使い、現地活動拠点となる住宅を購入する。</b><div class="bar"><i style="width:0%"></i></div><span class="st">売家を3軒見学。まだ買えていません（所持金55ドル）</span></li>
+        <li><b>③ ウォブリー島の各地を探索し、通常の仕事とは別の住民依頼やミッションを10件以上解決する。</b><div class="bar"><i style="width:calc(1 * 10%)"></i></div><span class="st">1 ／ 10 件</span></li>
+      </ul>
+      <p class="note" style="margin-top:12px">その他の成功（仕事・依頼の数には入れません）：上空レース</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="channels"><div class="wrap">
+  <div class="sec-h"><div class="en">CHANNELS</div><h2>YouTubeチャンネル</h2><p>結乃葉グループの動画は、3つのチャンネルで見られます。</p></div>
+  <div class="chs"><a class="ch" href="https://www.youtube.com/@Yunoha_Service" target="_blank" rel="noopener"><b>結乃葉総合サービス【公式】</b><span>会社の公式チャンネル。Steamゲームを舞台にした案件実況シリーズを投稿します。</span><span class="go">チャンネルを見る</span></a><a class="ch" href="https://www.youtube.com/@Wacha_Wacha_Game_Channel" target="_blank" rel="noopener"><b>ワチャワチャゲームチャンネル</b><span>賑やか3兄弟たちのゲーム実況・ショート・生配信。結乃葉ラジオもここで放送しています。</span><span class="go">チャンネルを見る</span></a><a class="ch" href="https://www.youtube.com/@WACHA_WACHA_ANIMATION_STUDIO" target="_blank" rel="noopener"><b>ワチャワチャアニメスタジオ</b><span>アニメーション作品のチャンネルです。</span><span class="go">チャンネルを見る</span></a></div>
+</div></section>
+
+<section id="movies"><div class="wrap">
+  <div class="sec-h"><div class="en">MOVIES</div><h2>動画</h2><p class="note">動画の一覧は 2026-12-20 09:18 時点のものです。</p></div>
+  <h3 class="sub-h">新着動画</h3>
+  <div class="yts"><a class="yt" href="https://www.youtube.com/watch?v=7mzKxWLfUdo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7mzKxWLfUdo/mqdefault.jpg" alt="" loading="lazy"><span class="t">【初投稿】小学生3兄弟で“会社”を設立しました！Steamゲームの依頼を解決します</span><span class="m">2026/05/30｜結乃葉総合サービス【公式】</span></a><a class="yt" href="https://www.youtube.com/watch?v=OyRWDdc3YsE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OyRWDdc3YsE/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラゆっくり実況】ダイヤ装備のゾンビ軍団！？雪山ダンジョン攻略 マイクラ工業革命！ Part6</span><span class="m">2026/12/18｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=ots539RyUkQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ots539RyUkQ/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラ】全身ネザライトで銃を持ってエンダードラゴン討伐！エリトラも手に入れた！ #4【ゆっくり実況】</span><span class="m">2026/12/17｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=Nskdok7AgbE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Nskdok7AgbE/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラゆっくり実況】ついに空を飛んだ！雪山の巨大ダンジョンへ マイクラ工業革命！ Part5</span><span class="m">2026/12/15｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=-iXm9btC4Ko" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-iXm9btC4Ko/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラ】銃を持って砂漠の遺跡へ！トラップで7回やられる大惨事！？ #3【ゆっくり実況】</span><span class="m">2026/12/13｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=JJdPdsUmC3A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JJdPdsUmC3A/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラゆっくり実況】エンドシティのお宝で錬金術が止まらない マイクラ工業革命！ Part4</span><span class="m">2026/12/11｜ワチャワチャゲームチャンネル</span></a></div>
+  <h3 class="sub-h">おすすめ動画<small>よく見られている動画です</small></h3>
+  <div class="yts"><a class="yt" href="https://www.youtube.com/watch?v=c7FsJZ6r8e4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/c7FsJZ6r8e4/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラ】ゼロから科学文明！銃と宮殿と一瞬で建つ家…そして大穴に落ちた #1【ゆっくり実況】</span><span class="m">2026/12/06｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=0XktuVWqvHM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/0XktuVWqvHM/mqdefault.jpg" alt="" loading="lazy"><span class="t">【マイクラゆっくり実況】ゼロから最強の工業帝国を作ります！ マイクラ工業革命！ Part1</span><span class="m">2026/12/02｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=7ZEiO5rPa8M" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7ZEiO5rPa8M/mqdefault.jpg" alt="" loading="lazy"><span class="t">【チャンネル開設1周年記念】新実況『鉄道開拓クラフト』始動！第1シリーズ「湖畔環状線 開拓記」公式OP【Minecraft Mod】</span><span class="m">2026/10/21｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=gJ1h0Emb5us" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/gJ1h0Emb5us/mqdefault.jpg" alt="" loading="lazy"><span class="t">【新3兄弟初参戦！】森に消えた村人を救え！霧森3兄弟からリレー始動！【Minecraft Dungeons Part1】</span><span class="m">2026/10/12｜ワチャワチャゲームチャンネル</span></a></div>
+  <h3 class="sub-h">おすすめショート<small>よく見られているショートです</small></h3>
+  <div class="yts shorts"><a class="yt" href="https://www.youtube.com/shorts/Ceo_Y9PQwLM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ceo_Y9PQwLM/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Ceo_Y9PQwLM/mqdefault.jpg'"><span class="t">【99 Nights】賑やか3兄弟の救出作戦録【第1夜】ラストシーン #ロブロックス #roblox #99nights #ROBLOX #shorts #shortvideo #short</span><span class="m">2025/10/14｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/shorts/jhZdNcs57Tc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jhZdNcs57Tc/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jhZdNcs57Tc/mqdefault.jpg'"><span class="t">サンタからカイへのプレゼント #メリークリスマス #merrychristmas #merrychristmas2024 #shorts #shortvideo #short #chatgpt</span><span class="m">2025/12/25｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/shorts/4VVP33cN0to" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4VVP33cN0to/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/4VVP33cN0to/mqdefault.jpg'"><span class="t">初ポケモンバトルなのにレベル差がヤバい！？ポッチャマの運命は…【コブルファクトリー／Shorts】</span><span class="m">2026/08/10｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/shorts/Lgae23kBMzM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Lgae23kBMzM/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Lgae23kBMzM/mqdefault.jpg'"><span class="t">最後の第3回戦！ポッチャマVSニャース！新たな仲間にできるか！？【コブルファクトリー Part3／#Shorts】</span><span class="m">2026/08/11｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/shorts/EhpLZAbVklY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EhpLZAbVklY/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/EhpLZAbVklY/mqdefault.jpg'"><span class="t">【マイクラアニメ】このぼうし、だれの！？ 千晴のおとどけ大作戦 #shorts</span><span class="m">2026/12/05｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/shorts/NUoZWTOjdfk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NUoZWTOjdfk/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/NUoZWTOjdfk/mqdefault.jpg'"><span class="t">ポッチャマVSドッコラー！2体目の仲間をゲットできるか！？【コブルファクトリー Part2／Shorts】</span><span class="m">2026/08/10｜ワチャワチャゲームチャンネル</span></a></div>
+  <h3 class="sub-h">結乃葉総合サービス【公式】の公開予定<small>各日 18:00 公開予定</small></h3>
+  <table class="list"><thead><tr><th>公開予定日</th><th>タイトル</th><th>状況</th></tr></thead><tbody><tr><td class="num">2027/01/01</td><td>【新・初投稿】小学生3兄弟の会社がパワーアップ！45人の仲間とSteamゲームの依頼を解決します！</td><td><span class="tag">公開予定</span></td></tr><tr><td class="num">2027/01/02</td><td>ウォブリー島出張編 Part1</td><td><span class="tag">公開予定</span></td></tr><tr><td class="num">2027/01/09</td><td>ウォブリー島出張編 Part2</td><td><span class="tag">公開予定</span></td></tr><tr><td class="num">2027/01/16</td><td>ウォブリー島出張編 Part3</td><td><span class="tag">公開予定</span></td></tr><tr><td class="num">2027/01/23</td><td>ウォブリー島出張編 Part4</td><td><span class="tag">公開予定</span></td></tr><tr><td class="num">2027/01/30</td><td>ウォブリー島出張編 Part5</td><td><span class="tag">公開予定</span></td></tr></tbody></table>
+  <p class="note" style="margin-top:10px">※予定は変わることがあります。</p>
+</div></section>
+
+<section id="radio"><div class="wrap">
+  <div class="sec-h"><div class="en">RADIO</div><h2>結乃葉ラジオ</h2><p>これまでの放送は、ワチャワチャゲームチャンネルで聞けます。</p></div>
+  <div class="yts"><a class="yt" href="https://www.youtube.com/watch?v=h6H7MkzVhx0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/h6H7MkzVhx0/mqdefault.jpg" alt="" loading="lazy"><span class="t">【結乃葉ラジオ #3】新体制スタート！ネイチャークラフターズ大集合SP！シジミさん・ガロンさん・もりっちさんと語り尽くす！【カイ】</span><span class="m">2026/11/07｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=GJwsn-2U7iw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/GJwsn-2U7iw/mqdefault.jpg" alt="" loading="lazy"><span class="t">【結乃葉ラジオ #2】1周年＆100人突破記念！シメジさんとわちゃわちゃトークSP！</span><span class="m">2026/10/04｜ワチャワチャゲームチャンネル</span></a><a class="yt" href="https://www.youtube.com/watch?v=VAB24uvfjZo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VAB24uvfjZo/mqdefault.jpg" alt="" loading="lazy"><span class="t">【結乃葉ラジオ #1】初回ゲストはリオさん！映画再公開＆1周年直前スペシャル！【カイ・ソラ・リク】</span><span class="m">2026/09/13｜ワチャワチャゲームチャンネル</span></a></div>
+  <div class="radio" style="margin-top:28px">
+    <span class="soon">準備中</span>
+    <h3>質問募集</h3>
+    <p style="margin:0">結乃葉ラジオの質問募集などにも、今後このホームページを活用していく予定です。始まるときは、ここでお知らせします。</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>結乃葉総合サービス株式会社</b></p>
+  <p>人と地域と未来を、まっすぐ結ぶ。</p>
+  <p>このホームページは、動画シリーズの中の架空の会社を紹介するものです。実在の会社・団体・地名とは関係ありません。</p>
+  <p>「Wobbly Life」は、その権利者のゲーム作品です。</p>
+  <p class="flinks"><a href="https://www.youtube.com/@Yunoha_Service" target="_blank" rel="noopener">結乃葉総合サービス【公式】</a><a href="https://www.youtube.com/@Wacha_Wacha_Game_Channel" target="_blank" rel="noopener">ワチャワチャゲームチャンネル</a><a href="https://www.youtube.com/@WACHA_WACHA_ANIMATION_STUDIO" target="_blank" rel="noopener">ワチャワチャアニメスタジオ</a></p>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dn"></dialog>
+
+<script>
+const M = [{"i":"01_0","name":"常盤 たいが","yomi":"ときわ たいが","g":1,"trio":"大館3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"安全物流管理部","yaku":"部長・安全物流統括責任者","tanto":"安全管理、輸送計画、経路管理、物流業務の統括","birth":"長男","grade":"小学5年生","cname":"赤","rgb":"#E53935","ink":"#ffffff","cid":"YNH-SL-001","role":"リーダー・ツッコミ","sei":"真面目、几帳面、面倒見がよい。","toku":"計画、指示、整理、チームのまとめ役。","niga":"アドリブ、ジョーク。","feat":"兄弟をまとめるしっかり者。責任感が強い。","theme":"リーダー・冒険・自由な発想"},{"i":"01_1","name":"常盤 みずき","yomi":"ときわ みずき","g":1,"trio":"大館3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"安全物流管理部","yaku":"現地調査担当","tanto":"現地調査、経路確認、輸送先の状況調査","birth":"次男","grade":"小学2年生","cname":"オレンジ","rgb":"#FB8C00","ink":"#14233a","cid":"YNH-SL-002","role":"ボケ・アイデア担当","sei":"好奇心旺盛、自由奔放、天然。","toku":"発見、アイデア、リアクション。","niga":"我慢、じっとしていること。","feat":"思いついたらすぐ行動する元気な弟。","theme":"リーダー・冒険・自由な発想"},{"i":"01_2","name":"常盤 しん","yomi":"ときわ しん","g":1,"trio":"大館3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"安全物流管理部","yaku":"物流サポート担当","tanto":"資材確認、荷物整理、輸送業務の補助","birth":"三男","grade":"小学1年生","cname":"黄色","rgb":"#FDD835","ink":"#14233a","cid":"YNH-SL-003","role":"癒し・天然ボケ","sei":"素直、甘えん坊、少し怖がり、食いしん坊。","toku":"応援、周囲を和ませること、運の良さ。","niga":"暗闇、一人行動。","feat":"兄たちに甘える愛されキャラクター。","theme":"リーダー・冒険・自由な発想"},{"i":"02_0","name":"桜木 カイ","yomi":"さくらぎ かい","g":2,"trio":"賑やか3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"経営陣","yaku":"代表取締役社長・案件統括責任者","tanto":"案件受付、担当部署の決定、業務報告確認、会社全体の統括","birth":"長男","grade":"小学5年生","cname":"青","rgb":"#1E63E9","ink":"#ffffff","cid":"YNH-EX-001","role":"リーダー・ツッコミ","sei":"明るく前向き、行動力がある。","toku":"企画、冒険、行動力、仲間を引っ張ること。","niga":"慎重な作業、待つこと。","feat":"思い立ったらすぐに挑戦する冒険好き。","theme":"冒険・遊び・にぎやかさ"},{"i":"02_1","name":"桜木 ソラ","yomi":"さくらぎ そら","g":2,"trio":"賑やか3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"経営陣","yaku":"取締役副社長・企画開発責任者","tanto":"新企画の立案、新機能の発案、開発アイデア、事業企画","birth":"次男","grade":"小学2年生","cname":"水色","rgb":"#38BDF8","ink":"#14233a","cid":"YNH-EX-002","role":"ボケ・発想担当","sei":"空想好き、自由で遊び心がある。","toku":"遊びの発想、面白いアイデア。","niga":"計画通りに行動すること。","feat":"予想外の遊びを思いつくムードメーカー。","theme":"冒険・遊び・にぎやかさ"},{"i":"02_2","name":"桜木 リク","yomi":"さくらぎ りく","g":2,"trio":"賑やか3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"経営陣","yaku":"取締役・広報福利厚生責任者","tanto":"広報活動、社員応援、休憩管理、福利厚生","birth":"三男","grade":"小学1年生","cname":"黄緑","rgb":"#9ACD32","ink":"#14233a","cid":"YNH-EX-003","role":"天然ボケ・癒し","sei":"甘えん坊、食べることが好き。","toku":"周囲を和ませること、食べ物探し。","niga":"空腹、我慢。","feat":"食べ物が大好きなかわいい末っ子。","theme":"冒険・遊び・にぎやかさ"},{"i":"03_0","name":"汐見 優馬","yomi":"しおみ ゆうま","g":3,"trio":"海星3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"現場サービス部","yaku":"部長・現場統括責任者","tanto":"現場管理、作業計画、清掃・接客・施設サービスの統括","birth":"長男","grade":"小学5年生","cname":"紺","rgb":"#1F2E55","ink":"#ffffff","cid":"YNH-FS-001","role":"ツッコミ・判断担当","sei":"真面目、責任感が強く、語彙力がある。","toku":"操縦、判断、整理。","niga":"自由奔放な弟たちへの対応。","feat":"落ち着いた判断力で兄弟を支える。","theme":"海・航海・判断力"},{"i":"03_1","name":"汐見 湊","yomi":"しおみ みなと","g":3,"trio":"海星3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"現場サービス部","yaku":"作業発見担当","tanto":"現場巡回、問題発見、作業箇所の確認","birth":"次男","grade":"小学2年生","cname":"ターコイズ","rgb":"#1FB5C1","ink":"#ffffff","cid":"YNH-FS-002","role":"ボケ・行動担当","sei":"元気、直感的、勢いがある。","toku":"直感的な行動、冒険。","niga":"慎重に行動すること。","feat":"勢いで突き進む元気な弟。","theme":"海・航海・判断力"},{"i":"03_2","name":"汐見 凪","yomi":"しおみ なぎ","g":3,"trio":"海星3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"現場サービス部","yaku":"改善提案担当","tanto":"現場改善、作業効率化、サービス改善の提案","birth":"三男","grade":"小学1年生","cname":"エメラルド","rgb":"#2E8B57","ink":"#ffffff","cid":"YNH-FS-003","role":"天然ボケ・策士","sei":"ぽわぽわしていて、観察力がある。","toku":"観察、作戦、周囲の状況把握。","niga":"急かされること。","feat":"おっとりしているが、意外と頭脳派。","theme":"海・航海・判断力"},{"i":"04_0","name":"天野 暁","yomi":"あまの あきら","g":4,"trio":"星空3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"施設設計開発部","yaku":"部長・施設設計開発責任者","tanto":"施設設計、建設計画、工場・建物・拠点の開発","birth":"長男","grade":"小学5年生","cname":"紫","rgb":"#6A3FB5","ink":"#ffffff","cid":"YNH-FD-001","role":"ツッコミ・設計リーダー","sei":"落ち着いていて、物作りが好き。","toku":"設計、建築、物作り。","niga":"予定変更。","feat":"計画的に建物や設備を作る設計担当。","theme":"星空・設計・建築"},{"i":"04_1","name":"天野 瞬","yomi":"あまの しゅん","g":4,"trio":"星空3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"施設設計開発部","yaku":"設備企画・開発担当","tanto":"新設備の企画、新機能の発案、施設設備の改善","birth":"次男","grade":"小学2年生","cname":"ピンク","rgb":"#F06292","ink":"#ffffff","cid":"YNH-FD-002","role":"ボケ・遊び担当","sei":"遊び好き、発想豊か、収集好き。","toku":"遊びの発想、アイテム収集。","niga":"片付け。","feat":"楽しいことを見つけるのが得意。","theme":"星空・設計・建築"},{"i":"04_2","name":"天野 灯","yomi":"あまの ともる","g":4,"trio":"星空3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"施設設計開発部","yaku":"快適環境担当","tanto":"施設環境の改善、快適性向上、利用環境の確認","birth":"三男","grade":"小学1年生","cname":"クリーム","rgb":"#F5E6B8","ink":"#14233a","cid":"YNH-FD-003","role":"癒し・仲裁担当","sei":"優しく穏やか。","toku":"仲裁、応援、周囲を和ませること。","niga":"ケンカ。","feat":"兄弟の間を取り持つ優しい末っ子。","theme":"星空・設計・建築"},{"i":"05_0","name":"白川 智樹","yomi":"しらかわ ともき","g":5,"trio":"白川3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"調査品質管理部","yaku":"部長・品質管理責任者","tanto":"品質管理、問題整理、改善案の検討、最終品質確認","birth":"長男","grade":"小学5年生","cname":"白","rgb":"#F5F5F5","ink":"#14233a","cid":"YNH-QA-001","role":"ツッコミ・分析担当","sei":"理屈っぽく、真面目。","toku":"整理、分析、論理的な判断。","niga":"勢い任せの行動。","feat":"冷静に状況を分析する頭脳派。","theme":"分析・研究・知識"},{"i":"05_1","name":"白川 慧","yomi":"しらかわ けい","g":5,"trio":"白川3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"調査品質管理部","yaku":"データ分析担当","tanto":"データ分析、性能検証、調査結果の整理","birth":"次男","grade":"小学2年生","cname":"シルバー","rgb":"#B0BEC5","ink":"#14233a","cid":"YNH-QA-002","role":"ボケ・研究担当","sei":"データ好き、研究熱心。","toku":"データ分析、情報収集、研究。","niga":"感覚だけで判断すること。","feat":"気になることをとことん調べる。","theme":"分析・研究・知識"},{"i":"05_2","name":"白川 稔","yomi":"しらかわ みのる","g":5,"trio":"白川3兄弟","base":"本社","city":"結星市","company":"結乃葉総合サービス株式会社","dept":"調査品質管理部","yaku":"品質確認サポート担当","tanto":"動作確認、チェック作業、品質管理の補助","birth":"三男","grade":"小学1年生","cname":"ベージュ","rgb":"#D7B98E","ink":"#14233a","cid":"YNH-QA-003","role":"癒し・応援担当","sei":"優しく、人に寄り添う。","toku":"応援、声掛け、仲間のサポート。","niga":"怒られること。","feat":"周囲を優しく支える末っ子。","theme":"分析・研究・知識"},{"i":"06_0","name":"朝霧 朔弥","yomi":"あさぎり さくや","g":6,"trio":"霧森3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"瑞葉支社経営部","yaku":"瑞葉支社長・地域安全統括責任者","tanto":"支社全体の指揮、行政連絡、安全・災害対策、捜索指揮","birth":"長男","grade":"小学5年生","cname":"深緑","rgb":"#0B6E4F","ink":"#ffffff","cid":"YMR-MZ-001","role":"ツッコミ・偵察担当","sei":"冷静で慎重。","toku":"観察、探索、追跡、偵察。","niga":"勢い任せの行動。","feat":"周囲をよく観察し、危険を察知する。","theme":"森林・探索・偵察"},{"i":"06_1","name":"朝霧 澪斗","yomi":"あさぎり みおと","g":6,"trio":"霧森3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"瑞葉支社経営部","yaku":"支社長補佐・現地調査主任","tanto":"現地・自然調査、住民への聞き込み、地域巡回、調査報告","birth":"次男","grade":"小学2年生","cname":"ライム","rgb":"#A4D83A","ink":"#14233a","cid":"YMR-MZ-002","role":"ボケ・動物担当","sei":"動物好きで元気。","toku":"探索、動物との交流。","niga":"整理整頓。","feat":"動物を見つけると夢中になる。","theme":"森林・探索・偵察"},{"i":"06_2","name":"朝霧 苺丸","yomi":"あさぎり いちまる","g":6,"trio":"霧森3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"瑞葉支社経営部","yaku":"支社長補佐・地域交流案内係","tanto":"来館者案内、相談受付、手掛かり管理、地域交流支援","birth":"三男","grade":"小学1年生","cname":"ローズ","rgb":"#E94F64","ink":"#ffffff","cid":"YMR-MZ-003","role":"天然ボケ・収集担当","sei":"おっとりしている。","toku":"アイテム収集、採集。","niga":"大きな音。","feat":"珍しいものを集めるのが好き。","theme":"森林・探索・偵察"},{"i":"07_0","name":"久世 蓮司","yomi":"くぜ れんじ","g":7,"trio":"機巧3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"機械整備開発部","yaku":"部長・整備統括責任者","tanto":"機械修理、設備整備、故障原因調査、整備計画","birth":"長男","grade":"小学5年生","cname":"黒","rgb":"#2F2F2F","ink":"#ffffff","cid":"YMR-ME-001","role":"ツッコミ・整備担当","sei":"責任感が強い。","toku":"修理、整備、機械の管理。","niga":"人に任せること。","feat":"機械のトラブルを解決する整備担当。","theme":"機械・整備・発明"},{"i":"07_1","name":"久世 奏多","yomi":"くぜ かなた","g":7,"trio":"機巧3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"機械整備開発部","yaku":"改造・発明担当","tanto":"機械改造、新設備の発明、機能改善","birth":"次男","grade":"小学2年生","cname":"ブロンズ","rgb":"#B5651D","ink":"#ffffff","cid":"YMR-ME-002","role":"ボケ・発明担当","sei":"好奇心旺盛で改造好き。","toku":"分解、改造、発明。","niga":"元に戻すこと。","feat":"何でも分解・改造したがる。","theme":"機械・整備・発明"},{"i":"07_2","name":"久世 結人","yomi":"くぜ ゆいと","g":7,"trio":"機巧3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"機械整備開発部","yaku":"安全点検・部品管理担当","tanto":"部品整理、工具管理、設備の安全確認","birth":"三男","grade":"小学1年生","cname":"金","rgb":"#F4D35E","ink":"#14233a","cid":"YMR-ME-003","role":"天然ボケ・安全確認担当","sei":"優しく穏やか。","toku":"整理、安全確認。","niga":"大きな音。","feat":"兄たちの作業を見守る安全係。","theme":"機械・整備・発明"},{"i":"08_0","name":"小森 岳人","yomi":"こもり がくと","g":8,"trio":"豊穣3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"農業食料管理部","yaku":"部長・農園運営責任者","tanto":"農業、収穫計画、料理、食料管理、農園運営","birth":"長男","grade":"小学5年生","cname":"深緑","rgb":"#556B2F","ink":"#ffffff","cid":"YMR-AG-001","role":"農園リーダー","sei":"真面目で責任感が強い。","toku":"農業、料理、動物の世話、食料管理。","niga":"機械、派手な演出、食物を粗末にすること。","feat":"農園と食料を管理するしっかり者。","theme":"農業・料理・動物の世話"},{"i":"08_1","name":"小森 実央","yomi":"こもり みお","g":8,"trio":"豊穣3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"農業食料管理部","yaku":"料理開発・食材調達担当","tanto":"新メニュー開発、食材発見、味見、接客","birth":"次男","grade":"小学2年生","cname":"オレンジ","rgb":"#F08A24","ink":"#14233a","cid":"YMR-AG-002","role":"発明料理・ボケ担当","sei":"奇抜な発想が好き。","toku":"新メニュー、料理の発想、味見。","niga":"計量、レシピ、片付け。","feat":"独創的な料理を作る。","theme":"農業・料理・動物の世話"},{"i":"08_2","name":"小森 芽生","yomi":"こもり めい","g":8,"trio":"豊穣3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"農業食料管理部","yaku":"動物管理・生活支援担当","tanto":"動物の世話、健康観察、仲間の生活支援","birth":"三男","grade":"小学1年生","cname":"黄緑","rgb":"#8AC926","ink":"#14233a","cid":"YMR-AG-003","role":"動物係・癒し担当","sei":"おっとりしていて優しい。","toku":"動物の世話、動物の気持ちを察すること、回復。","niga":"動物と別れること、大声で叱られること。","feat":"動物たちに好かれる末っ子。","theme":"農業・料理・動物の世話"},{"i":"09_0","name":"水瀬 詩音","yomi":"みなせ しおん","g":9,"trio":"彩音3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"企画演出広報部","yaku":"部長・総合演出責任者","tanto":"企画立案、脚本、司会、演出、進行管理、役割分担","birth":"長男","grade":"小学5年生","cname":"紫","rgb":"#7B2CBF","ink":"#ffffff","cid":"YMR-PR-001","role":"演出リーダー","sei":"穏やかで落ち着いている。","toku":"台本、進行、役割分担。","niga":"即興演技、自分が主役になること、緊張。","feat":"イベントや舞台の進行を担当する。","theme":"音楽・演出・記録"},{"i":"09_1","name":"水瀬 奏夢","yomi":"みなせ かなめ","g":9,"trio":"彩音3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"企画演出広報部","yaku":"音響・音楽担当","tanto":"BGM、効果音、音響演出、音による探索","birth":"次男","grade":"小学2年生","cname":"青","rgb":"#4361EE","ink":"#ffffff","cid":"YMR-PR-002","role":"音響・にぎやかボケ担当","sei":"明るく元気。","toku":"音楽、効果音、音まね。","niga":"静かに待つこと、音量調整。","feat":"音で場を盛り上げる。","theme":"音楽・演出・記録"},{"i":"09_2","name":"水瀬 絵空","yomi":"みなせ えそら","g":9,"trio":"彩音3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"企画演出広報部","yaku":"記録・デザイン担当","tanto":"スケッチ、現場記録、地図作成、デザイン","birth":"三男","grade":"小学1年生","cname":"水色","rgb":"#72DDF7","ink":"#14233a","cid":"YMR-PR-003","role":"記録・静かな天然担当","sei":"恥ずかしがり屋で優しい。","toku":"絵、記憶、観察、記録。","niga":"人前で話すこと、急いで説明すること。","feat":"静かに周囲を記録する。","theme":"音楽・演出・記録"},{"i":"10_0","name":"風間 颯真","yomi":"かざま そうま","g":10,"trio":"疾風3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"防災救助活動部","yaku":"部長・救助活動責任者","tanto":"救助計画、避難誘導、救助隊統括、災害対応","birth":"長男","grade":"小学5年生","cname":"青","rgb":"#0077B6","ink":"#ffffff","cid":"YMR-RS-001","role":"スポーツリーダー・救助担当","sei":"正々堂々としていて活発。","toku":"走る、跳ぶ、登る、救助、持久力。","niga":"機械操作、狭い場所、待つこと。","feat":"運動能力が高く、仲間を助ける。","theme":"スポーツ・運動・救助"},{"i":"10_1","name":"風間 跳馬","yomi":"かざま とうま","g":10,"trio":"疾風3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"防災救助活動部","yaku":"緊急対応・突破活動担当","tanto":"障害物の突破、高所への移動、緊急時の現場対応","birth":"次男","grade":"小学2年生","cname":"赤","rgb":"#D62828","ink":"#ffffff","cid":"YMR-RS-002","role":"突破・アクションボケ担当","sei":"負けず嫌いで活発。","toku":"ジャンプ、アクロバット、アクション。","niga":"慎重な行動、長い説明、注射。","feat":"難しい場所にも果敢に挑戦する。","theme":"スポーツ・運動・救助"},{"i":"10_2","name":"風間 歩夢","yomi":"かざま あゆむ","g":10,"trio":"疾風3兄弟","base":"瑞葉支社","city":"瑞葉市","company":"結乃葉みらい地域サービス株式会社","dept":"防災救助活動部","yaku":"応援・補給支援担当","tanto":"物資・水分補給、仲間の付き添い、避難者支援","birth":"三男","grade":"小学1年生","cname":"緑","rgb":"#2A9D4F","ink":"#ffffff","cid":"YMR-RS-003","role":"応援・努力家・癒し担当","sei":"素直で一生懸命。","toku":"持久力、補給、付き添い、応援。","niga":"高いジャンプ、速い乗り物、急かされること。","feat":"兄たちを一生懸命応援する。","theme":"スポーツ・運動・救助"},{"i":"11_0","name":"三枝 直人","yomi":"さえぐさ なおと","g":11,"trio":"陽だまり3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"花丘支社経営部","yaku":"花丘支社長・地域交流統括責任者","tanto":"支社全体の指揮、地域の店や施設との連携・交渉、地域案内、人助け相談","birth":"長男","grade":"小学5年生","cname":"コーラルオレンジ","rgb":"#FF7F50","ink":"#14233a","cid":"YHO-HO-001","role":"地域交流リーダー・まとめ役","sei":"明るく社交的。初対面の人とも仲良くなれる。","toku":"コミュニケーション、交渉、地域案内、人助け。","niga":"断ること、細かい計算。","feat":"地域の店や施設に詳しい。","theme":"地域交流・お手伝い・人とのつながり"},{"i":"11_1","name":"三枝 陽向","yomi":"さえぐさ ひなた","g":11,"trio":"陽だまり3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"花丘支社経営部","yaku":"支社長補佐・宣伝イベント担当","tanto":"宣伝、チラシ作成、呼び込み、イベントの盛り上げ、接客","birth":"次男","grade":"小学2年生","cname":"ネイビー","rgb":"#1F3A93","ink":"#ffffff","cid":"YHO-HO-002","role":"宣伝・イベント盛り上げ担当","sei":"元気で目立ちたがり。","toku":"宣伝、企画、チラシ、呼び込み、接客。","niga":"静かにすること、地道な作業、時間管理。","feat":"イベントを盛り上げるのが大好き。","theme":"地域交流・お手伝い・人とのつながり"},{"i":"11_2","name":"三枝 千晴","yomi":"さえぐさ ちはる","g":11,"trio":"陽だまり3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"花丘支社経営部","yaku":"支社長補佐・お届けお手伝い係","tanto":"配達、落とし物の受付とお届け、困りごとのお手伝い","birth":"三男","grade":"小学1年生","cname":"ミントグリーン","rgb":"#7FDBB6","ink":"#14233a","cid":"YHO-HO-003","role":"お届け・お手伝い・癒し担当","sei":"優しく恥ずかしがり屋。","toku":"配達、落とし物届け、気配り。","niga":"大声、一人で遠くに行くこと、急かされること。","feat":"困っている人を見つけると手伝う。","theme":"地域交流・お手伝い・人とのつながり"},{"i":"12_0","name":"成瀬 悠斗","yomi":"なるせ ゆうと","g":12,"trio":"乗風3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"交通案内部","yaku":"部長・交通案内統括責任者","tanto":"交通案内、時刻表・路線図の作成、ルート計画、移動計画の管理","birth":"長男","grade":"小学5年生","cname":"スカイブルー","rgb":"#4FB3E8","ink":"#14233a","cid":"YHO-TR-001","role":"交通リーダー・案内役","sei":"冷静で時刻表や路線図、地図が好き。","toku":"交通案内、時刻表、ルート計画。","niga":"予定外の寄り道、遅延、弟の暴走。","feat":"交通や移動の計画を立てる。","theme":"乗り物・交通・街の案内"},{"i":"12_1","name":"成瀬 陸斗","yomi":"なるせ りくと","g":12,"trio":"乗風3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"交通案内部","yaku":"乗り物調査・運転体験担当","tanto":"乗り物の調査、車種の確認、運転シミュレーション、乗り物イベント","birth":"次男","grade":"小学2年生","cname":"レモンイエロー","rgb":"#F5E050","ink":"#14233a","cid":"YHO-TR-002","role":"乗り物探検・運転体験ボケ担当","sei":"活発で乗り物全般が好き。","toku":"乗り物探し、車種当て、運転シミュレーション。","niga":"待つこと、静かに乗ること、方向音痴。","feat":"乗り物を見つけると夢中になる。","theme":"乗り物・交通・街の案内"},{"i":"12_2","name":"成瀬 晴","yomi":"なるせ はる","g":12,"trio":"乗風3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"交通案内部","yaku":"乗車記録・切符管理担当","tanto":"乗車記録、切符・駅スタンプの管理、運行記録の整理","birth":"三男","grade":"小学1年生","cname":"ライトグレー","rgb":"#B8C0C8","ink":"#14233a","cid":"YHO-TR-003","role":"乗車記録・切符収集・癒し担当","sei":"おっとりしている。","toku":"記録、収集、観察、切符集め。","niga":"忘れ物、大きな音、急な予定変更。","feat":"切符や駅スタンプを集めている。","theme":"乗り物・交通・街の案内"},{"i":"13_0","name":"藤崎 蒼介","yomi":"ふじさき そうすけ","g":13,"trio":"映空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"映像制作部","yaku":"部長・映像監督","tanto":"撮影計画、構図、動画撮影、編集指示、映像の品質管理","birth":"長男","grade":"小学5年生","cname":"ワインレッド","rgb":"#8E1B3A","ink":"#ffffff","cid":"YHO-VD-001","role":"映像監督・撮影リーダー","sei":"落ち着いていて真面目。納得するまで撮影する。","toku":"カメラ、構図、動画撮影、編集指示。","niga":"予定変更、即興演技、妥協。","feat":"映像作品の完成度にこだわる。","theme":"写真・映像・動画制作"},{"i":"13_1","name":"藤崎 海斗","yomi":"ふじさき かいと","g":13,"trio":"映空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"映像制作部","yaku":"出演・アクション企画担当","tanto":"動画出演、リアクション、アクション、動画企画","birth":"次男","grade":"小学2年生","cname":"ターコイズブルー","rgb":"#1FB5C1","ink":"#ffffff","cid":"YHO-VD-002","role":"出演・アクション・企画ボケ担当","sei":"明るく目立ちたがり。","toku":"演技、リアクション、変顔、アクション。","niga":"じっとすること、真面目な演技、NGを出さないこと。","feat":"カメラの前で活躍する。","theme":"写真・映像・動画制作"},{"i":"13_2","name":"藤崎 美月","yomi":"ふじさき みつき","g":13,"trio":"映空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"映像制作部","yaku":"写真整理・音声記録担当","tanto":"写真整理、録音、アルバム作成、撮影記録","birth":"三男","grade":"小学1年生","cname":"ラベンダー","rgb":"#A98BD9","ink":"#14233a","cid":"YHO-VD-003","role":"写真整理・音声記録・癒し担当","sei":"おとなしく優しい。","toku":"写真整理、録音、アルバム、観察。","niga":"大きな音、人前での発表、急な撮影。","feat":"映像制作を静かに支える。","theme":"写真・映像・動画制作"},{"i":"14_0","name":"水野 晴紀","yomi":"みずの はるき","g":14,"trio":"知空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"科学研究部","yaku":"部長・研究開発責任者","tanto":"科学調査、仮説の検討、実験計画、研究結果の解説","birth":"長男","grade":"小学5年生","cname":"エメラルドブルー","rgb":"#0F9B8E","ink":"#ffffff","cid":"YHO-SC-001","role":"研究リーダー・科学解説担当","sei":"知的で冷静。疑問を調べることが好き。","toku":"科学知識、観察、仮説、実験計画。","niga":"予想外の結果、騒がしい場所、弟が説明を聞かないこと。","feat":"科学的な視点で物事を考える。","theme":"科学・実験・自然現象の研究"},{"i":"14_1","name":"水野 拓海","yomi":"みずの たくみ","g":14,"trio":"知空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"科学研究部","yaku":"実験・発明担当","tanto":"実験装置の工作、試作、新しい発明","birth":"次男","grade":"小学2年生","cname":"マンダリンオレンジ","rgb":"#F28C28","ink":"#14233a","cid":"YHO-SC-002","role":"実験・発明・ボケ担当","sei":"好奇心旺盛で大胆。","toku":"工作、実験装置、発想、発明。","niga":"説明書、片付け、失敗予測。","feat":"思いついた実験をすぐに試したがる。","theme":"科学・実験・自然現象の研究"},{"i":"14_2","name":"水野 悠真","yomi":"みずの ゆうま","g":14,"trio":"知空3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"科学研究部","yaku":"自然観察・記録担当","tanto":"植物・昆虫・雲・星の観察、観察日記、発見の記録","birth":"三男","grade":"小学1年生","cname":"パールホワイト","rgb":"#EDEAE0","ink":"#14233a","cid":"YHO-SC-003","role":"自然観察・記録・癒し担当","sei":"おっとりしていて優しい。","toku":"自然観察、植物、昆虫、記録、発見。","niga":"大きな音、怖い実験、急かされること。","feat":"虫や植物、雲や星を観察日記に記録する。","theme":"科学・実験・自然現象の研究"},{"i":"15_0","name":"七瀬 蓮","yomi":"ななせ れん","g":15,"trio":"ひらめき3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"謎解き企画部","yaku":"部長・謎解き企画責任者","tanto":"謎解きイベントの企画、暗号・パズルの設計、作戦立案","birth":"長男","grade":"小学5年生","cname":"ディープターコイズ","rgb":"#00727A","ink":"#ffffff","cid":"YHO-PZ-001","role":"謎解きリーダー・パズル設計担当","sei":"冷静で頭の回転が速い。少し負けず嫌い。","toku":"論理パズル、暗号解読、謎解きイベント企画、作戦立案。","niga":"直感だけで進めること、簡単な説明を何度も繰り返すこと。","feat":"難しい謎に挑戦し、オリジナルの暗号も作る。","theme":"謎解き・暗号・パズル"},{"i":"15_1","name":"七瀬 琥太郎","yomi":"ななせ こたろう","g":15,"trio":"ひらめき3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"謎解き企画部","yaku":"手がかり探索担当","tanto":"隠しアイテム・仕掛けの探索、ひらめきクイズ制作、会場の下見","birth":"次男","grade":"小学2年生","cname":"ブライトオレンジ","rgb":"#FF8C00","ink":"#14233a","cid":"YHO-PZ-002","role":"手がかり探し・探索担当","sei":"元気いっぱいで好奇心旺盛。","toku":"隠しアイテム探し、探索、仕掛けの発見、ひらめきクイズ。","niga":"長い推理、じっと考え続けること、見つけたものを黙っておくこと。","feat":"行動力があり、思いがけない手がかりを発見する。","theme":"謎解き・暗号・パズル"},{"i":"15_2","name":"七瀬 結月","yomi":"ななせ ゆづき","g":15,"trio":"ひらめき3兄弟","base":"花丘支社","city":"花丘町","company":"結乃葉はなおか交流サービス株式会社","dept":"謎解き企画部","yaku":"観察・チェック担当","tanto":"間違い探し、問題の細かいチェック、絵合わせ・形の確認","birth":"三男","grade":"小学1年生","cname":"ラベンダー","rgb":"#D1B3F0","ink":"#14233a","cid":"YHO-PZ-003","role":"観察・間違い探し・癒し担当","sei":"おっとりしていて優しい。不思議な発想をする。","toku":"間違い探し、絵合わせ、形の違いの発見、細かい観察。","niga":"難しい言葉、大きな音、急いで答えを出すこと。","feat":"兄たちが見落とした小さなヒントに気づく。","theme":"謎解き・暗号・パズル"}];
+const IMG = n => 'img/' + n + '.webp';
+const grid = document.getElementById('grid'), q = document.getElementById('q'), count = document.getElementById('count'), dlg = document.getElementById('dlg');
+let base = '', group = 0, shown = [];
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function draw(){
+  const w = q.value.trim();
+  shown = M.filter(m => (!base || m.base === base) && (!group || m.g === group) &&
+    (!w || [m.name, m.yomi, m.dept, m.trio, m.yaku, m.toku, m.sei, m.role, m.cname, m.city].join(' ').includes(w)));
+  grid.innerHTML = shown.map(m => `<button type="button" class="mem" style="--c:${m.rgb}" data-i="${m.i}">
+    <span class="ph"><img src="${IMG('m'+m.i)}" alt="" loading="lazy" width="367" height="480"></span>
+    <span class="tx"><span class="yo">${esc(m.yomi)}</span><span class="na">${esc(m.name)}</span><span class="de">${esc(m.base)}｜${esc(m.dept)}</span><span class="ya">${esc(m.trio)}・${m.birth}</span></span></button>`).join('')
+    || '<p class="empty">あてはまる社員が見つかりませんでした。</p>';
+  const g = group ? M.find(m => m.g === group) : null;
+  count.innerHTML = `${shown.length}人を表示中` + (g ? `（${esc(g.dept)}・${esc(g.trio)}）　<button type="button" class="chip" id="clr">しぼりこみを解除</button>` : '');
+}
+function open(i){
+  const k = shown.findIndex(m => m.i === i), m = shown[k]; if (!m) return;
+  dlg.style.setProperty('--c', m.rgb); dlg.style.setProperty('--k', m.ink);
+  dlg.innerHTML = `<div class="dh"><img src="${IMG('m'+m.i)}" alt=""><div class="t"><div class="yo">${esc(m.yomi)}</div><h3 id="dn">${esc(m.name)}</h3>
+    <div class="badges"><span class="badge col">担当カラー：${esc(m.cname)}</span><span class="badge">${esc(m.trio)}・${m.birth}</span><span class="badge">${m.grade}</span></div></div></div>
+    <div class="db"><dl>
+    <dt>会社</dt><dd>${esc(m.company)}（${esc(m.base)}・${esc(m.city)}）</dd>
+    <dt>部署</dt><dd>${esc(m.dept)}</dd><dt>役職</dt><dd>${esc(m.yaku)}</dd><dt>担当業務</dt><dd>${esc(m.tanto)}</dd>
+    <dt>役割</dt><dd>${esc(m.role)}</dd><dt>性格</dt><dd>${esc(m.sei)}</dd><dt>得意</dt><dd>${esc(m.toku)}</dd><dt>苦手</dt><dd>${esc(m.niga)}</dd>
+    <dt>特徴</dt><dd>${esc(m.feat)}</dd><dt>3兄弟のテーマ</dt><dd>${esc(m.theme)}</dd><dt>社員証番号</dt><dd>${m.cid}</dd></dl>
+    <img class="card" src="${IMG('c'+m.i)}" alt="${esc(m.name)}の社員証" loading="lazy" width="760" height="478"></div>
+    <div class="dnav"><button type="button" data-i="${shown[(k - 1 + shown.length) % shown.length].i}">← 前の人</button><button type="button" class="x" data-x>とじる</button><button type="button" data-i="${shown[(k + 1) % shown.length].i}">次の人 →</button></div>`;
+  if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0;
+}
+grid.addEventListener('click', e => { const b = e.target.closest('.mem'); if (b) open(b.dataset.i); });
+dlg.addEventListener('click', e => { const b = e.target.closest('button'); if (e.target === dlg || (b && 'x' in b.dataset)) dlg.close(); else if (b) open(b.dataset.i); });
+q.addEventListener('input', draw);
+count.addEventListener('click', e => { if (e.target.id === 'clr') { group = 0; draw(); } });
+document.querySelectorAll('.chip[data-b]').forEach(c => c.addEventListener('click', () => {
+  base = c.dataset.b; group = 0; document.querySelectorAll('.chip[data-b]').forEach(x => x.setAttribute('aria-pressed', x === c)); draw(); }));
+document.querySelectorAll('.dept').forEach(d => d.addEventListener('click', () => {
+  group = +d.dataset.g; base = ''; q.value = ''; document.querySelectorAll('.chip[data-b]').forEach(x => x.setAttribute('aria-pressed', x.dataset.b === '')); draw();
+  document.getElementById('members').scrollIntoView(); }));
+draw();
+</script>
+</body>
+</html>
